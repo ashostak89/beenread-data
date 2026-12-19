@@ -1,0 +1,98 @@
+{
+  "packages": [
+    {
+      "format": "beenread_catalog_sqlite",
+      "schema_version": 2,
+      "data_version": "experiment-689ae9cff23a",
+      "language": "ru",
+      "languages": [
+        "ru"
+      ],
+      "counts": {
+        "works": 5928,
+        "titles": 6118,
+        "authors": 5445,
+        "author_names": 9109,
+        "work_authors": 5635,
+        "editions": 5441,
+        "edition_languages": 5697,
+        "edition_isbns": 2152,
+        "external_refs": 5950,
+        "series": 2,
+        "series_titles": 5,
+        "series_members": 4
+      },
+      "size_bytes": 9256960,
+      "sha256": "7c0c613fb85ae97a32f85be35e5b893557be2b99bddf445f372ae0e8416b2ca7",
+      "compressed": {
+        "filename": "ru-catalog.sqlite.gz",
+        "size_bytes": 3773111,
+        "sha256": "12035d526481e6725a640392e89175b69a6835dbd4c4913985a8e7fda07531ba",
+        "encoding": "gzip"
+      },
+      "tokenizers": [
+        "unicode61",
+        "trigram"
+      ],
+      "min_app_version": "1.1.0",
+      "created_at": "2026-12-19",
+      "experimental": true,
+      "work_ids_sha256": "9cb175b59c997779c60ac99d64d0228eb314607efa8fb3d971ebdf2b9182e7c1",
+      "evidence": {
+        "edition_language_works": 5412,
+        "explicit_title_language_works": 18,
+        "both": 2,
+        "language_evidenced_works": 5428,
+        "cyrillic_script_only_works": 500,
+        "total": 5928
+      }
+    },
+    {
+      "format": "beenread_catalog_sqlite",
+      "schema_version": 2,
+      "data_version": "experiment-689ae9cff23a",
+      "language": "he",
+      "languages": [
+        "he"
+      ],
+      "counts": {
+        "works": 1997,
+        "titles": 2079,
+        "authors": 1965,
+        "author_names": 3310,
+        "work_authors": 2112,
+        "editions": 1999,
+        "edition_languages": 2108,
+        "edition_isbns": 266,
+        "external_refs": 2006,
+        "series": 1,
+        "series_titles": 3,
+        "series_members": 3
+      },
+      "size_bytes": 2777088,
+      "sha256": "c14ec1de79c07d0eea371dcb34cea12d673a4827569d367d516d756742067cd4",
+      "compressed": {
+        "filename": "he-catalog.sqlite.gz",
+        "size_bytes": 1073391,
+        "sha256": "b764ffa81c70179f10b05e597699dd2e5c13bcf57325d744ef7dc2d8fc6204a0",
+        "encoding": "gzip"
+      },
+      "tokenizers": [
+        "unicode61",
+        "trigram"
+      ],
+      "min_app_version": "1.1.0",
+      "created_at": "2026-12-19",
+      "experimental": true,
+      "work_ids_sha256": "59e94767f29650d4df7011a5a3bf5f66470f7bff6dc449b36481d7f20346eedb",
+      "evidence": {
+        "edition_language_works": 1991,
+        "explicit_title_language_works": 6,
+        "both": 0,
+        "language_evidenced_works": 1997,
+        "cyrillic_script_only_works": 0,
+        "total": 1997
+      }
+    }
+  ]
+}
