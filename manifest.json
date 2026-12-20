@@ -3,7 +3,7 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "experiment-689ae9cff23a",
+      "data_version": "ru-authors-20261220-49cba9d8116e",
       "language": "ru",
       "languages": [
         "ru"
@@ -12,7 +12,7 @@
         "works": 5928,
         "titles": 6118,
         "authors": 5445,
-        "author_names": 9109,
+        "author_names": 9523,
         "work_authors": 5635,
         "editions": 5441,
         "edition_languages": 5697,
@@ -22,12 +22,12 @@
         "series_titles": 5,
         "series_members": 4
       },
-      "size_bytes": 9256960,
-      "sha256": "7c0c613fb85ae97a32f85be35e5b893557be2b99bddf445f372ae0e8416b2ca7",
+      "size_bytes": 9457664,
+      "sha256": "49cba9d8116e32782a568475876adbb29f6e216262560119370c4075971a9c72",
       "compressed": {
-        "filename": "ru-catalog.sqlite.gz",
-        "size_bytes": 3773111,
-        "sha256": "12035d526481e6725a640392e89175b69a6835dbd4c4913985a8e7fda07531ba",
+        "filename": "ru-authors-20261220-49cba9d8116e.sqlite.gz",
+        "size_bytes": 3864528,
+        "sha256": "3b0b4fb3a2fd508434b59ee5ace97fabcfcc9854afb2817c1ca63d9525f74cf2",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -35,7 +35,7 @@
         "trigram"
       ],
       "min_app_version": "1.1.0",
-      "created_at": "2026-12-19",
+      "created_at": "2026-12-20",
       "experimental": true,
       "work_ids_sha256": "9cb175b59c997779c60ac99d64d0228eb314607efa8fb3d971ebdf2b9182e7c1",
       "evidence": {
