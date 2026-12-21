@@ -3,31 +3,31 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "ru-authors-20261220-49cba9d8116e",
+      "data_version": "ru-fullcards-20261221-8a0cf1ff9382",
       "language": "ru",
       "languages": [
         "ru"
       ],
       "counts": {
-        "works": 5928,
-        "titles": 6118,
-        "authors": 5445,
-        "author_names": 9523,
-        "work_authors": 5635,
-        "editions": 5441,
-        "edition_languages": 5697,
-        "edition_isbns": 2152,
-        "external_refs": 5950,
-        "series": 2,
-        "series_titles": 5,
-        "series_members": 4
+        "works": 1284,
+        "titles": 2446,
+        "authors": 345,
+        "author_names": 661,
+        "work_authors": 1335,
+        "editions": 1254,
+        "edition_languages": 1166,
+        "edition_isbns": 990,
+        "external_refs": 1284,
+        "series": 205,
+        "series_titles": 278,
+        "series_members": 986
       },
-      "size_bytes": 9457664,
-      "sha256": "49cba9d8116e32782a568475876adbb29f6e216262560119370c4075971a9c72",
+      "size_bytes": 4493312,
+      "sha256": "8a0cf1ff9382134d290e2ddf00b2daf6a50bcca2e52a2545a36de88428621f09",
       "compressed": {
-        "filename": "ru-authors-20261220-49cba9d8116e.sqlite.gz",
-        "size_bytes": 3864528,
-        "sha256": "3b0b4fb3a2fd508434b59ee5ace97fabcfcc9854afb2817c1ca63d9525f74cf2",
+        "filename": "ru-fullcards-20261221-8a0cf1ff9382.sqlite.gz",
+        "size_bytes": 1447890,
+        "sha256": "643cc7c5fde596fd0e2cf247a419433aa21ffb27479b2ad6e2c194d94c51f297",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -35,17 +35,18 @@
         "trigram"
       ],
       "min_app_version": "1.1.0",
-      "created_at": "2026-12-20",
+      "created_at": "2026-12-21",
       "experimental": true,
-      "work_ids_sha256": "9cb175b59c997779c60ac99d64d0228eb314607efa8fb3d971ebdf2b9182e7c1",
+      "work_ids_sha256": "504c9e8d2384ba0acd43896e3e40f80c28588da827d42aef0aa23e0bcb21efaa",
       "evidence": {
-        "edition_language_works": 5412,
-        "explicit_title_language_works": 18,
-        "both": 2,
-        "language_evidenced_works": 5428,
-        "cyrillic_script_only_works": 500,
-        "total": 5928
-      }
+        "edition_language_works": 680,
+        "explicit_title_language_works": 1284,
+        "both": 680,
+        "language_evidenced_works": 1284,
+        "cyrillic_script_only_works": 0,
+        "total": 1284
+      },
+      "note": "Full-cards candidate pack: CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Test pack approved by Andrey 2026-12-21."
     },
     {
       "format": "beenread_catalog_sqlite",
@@ -84,7 +85,7 @@
       "min_app_version": "1.1.0",
       "created_at": "2026-12-19",
       "experimental": true,
-      "work_ids_sha256": "59e94767f29650d4df7011a5a3bf5f66470f7bff6dc449b36481d7f20346eedb",
+      "work_ids_sha256": "59e94767f29650d4df7011a5a3bf66470f7bff6dc449b36481d7f20346eedb",
       "evidence": {
         "edition_language_works": 1991,
         "explicit_title_language_works": 6,
