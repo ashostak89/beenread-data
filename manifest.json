@@ -3,7 +3,7 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "ru-fullcards-v3-20261223-b9eb7336a26c",
+      "data_version": "ru-fullcards-v4.1-20261223-534ac819c55f",
       "language": "ru",
       "languages": [
         "ru"
@@ -18,17 +18,17 @@
         "edition_languages": 3051,
         "edition_isbns": 2833,
         "external_refs": 3169,
-        "series": 333,
-        "series_titles": 333,
+        "series": 307,
+        "series_titles": 307,
         "series_members": 1079,
         "work_descriptions": 3169
       },
-      "size_bytes": 7413760,
-      "sha256": "b9eb7336a26c79279309cbdb0461c4cbb151be834ddf19950e53fbe5485a38d8",
+      "size_bytes": 7409664,
+      "sha256": "534ac819c55f3ea52c83ab5702fc39ca208f11c4a9d43dc610c807560a75381f",
       "compressed": {
-        "filename": "ru-fullcards-v3-20261223-b9eb7336a26c.sqlite.gz",
-        "size_bytes": 2527645,
-        "sha256": "0b305087fa5469fd8618b4ebfecadc0989ef64ce93c364b0d436bcc22fd71eef",
+        "filename": "ru-fullcards-v4.1-20261223-534ac819c55f.sqlite.gz",
+        "size_bytes": 2526491,
+        "sha256": "e8adbbbb08022e2cca9bee60d49f770f143019a7070e1352b2ca31a4cf1842e0",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -47,54 +47,7 @@
         "cyrillic_script_only_works": 0,
         "total": 3169
       },
-      "note": "Full-cards pack v3 (3169 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Series fix: series keys built from full names (series:name:*), no slug-generated keys. Published with Andrey's approval 2026-12-23."
-    },
-    {
-      "format": "beenread_catalog_sqlite",
-      "schema_version": 2,
-      "data_version": "experiment-689ae9cff23a",
-      "language": "he",
-      "languages": [
-        "he"
-      ],
-      "counts": {
-        "works": 1997,
-        "titles": 2079,
-        "authors": 1965,
-        "author_names": 3310,
-        "work_authors": 2112,
-        "editions": 1999,
-        "edition_languages": 2108,
-        "edition_isbns": 266,
-        "external_refs": 2006,
-        "series": 1,
-        "series_titles": 3,
-        "series_members": 3
-      },
-      "size_bytes": 2777088,
-      "sha256": "c14ec1de79c07d0eea371dcb34cea12d673a4827569d367d516d756742067cd4",
-      "compressed": {
-        "filename": "he-catalog.sqlite.gz",
-        "size_bytes": 1073391,
-        "sha256": "b764ffa81c70179f10b05e597699dd2e5c13bcf57325d744ef7dc2d8fc6204a0",
-        "encoding": "gzip"
-      },
-      "tokenizers": [
-        "unicode61",
-        "trigram"
-      ],
-      "min_app_version": "1.1.0",
-      "created_at": "2026-12-19",
-      "experimental": true,
-      "work_ids_sha256": "59e94767f29650d4df7011a5a3bf66470f7bff6dc449b36481d7f20346eedb",
-      "evidence": {
-        "edition_language_works": 1991,
-        "explicit_title_language_works": 6,
-        "both": 0,
-        "language_evidenced_works": 1997,
-        "cyrillic_script_only_works": 0,
-        "total": 1997
-      }
+      "note": "Full-cards candidate pack ru-fullcards-v4.1-20261223 (3169 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Published 2026-12-23 with Andrey's approval; supersedes v3 (series merges, numbering_continuous flags, Nemo position corrections)."
     }
   ]
 }
