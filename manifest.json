@@ -3,7 +3,7 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "ru-fullcards-v4.3-20261224-e7de40fb9124",
+      "data_version": "ru-fullcards-v4.4-20261224-7f6dca6b4104",
       "language": "ru",
       "languages": [
         "ru"
@@ -23,12 +23,12 @@
         "series_members": 1094,
         "work_descriptions": 3184
       },
-      "size_bytes": 7438336,
-      "sha256": "e7de40fb9124b353284b8cf55842893b62616f04d821bfc5773d0f73e30da94b",
+      "size_bytes": 7442432,
+      "sha256": "7f6dca6b4104d8770e78f0ca60d24910a25294deca3305109ba980a8ffbd6b72",
       "compressed": {
-        "filename": "ru-fullcards-v4.3-20261224-e7de40fb9124.sqlite.gz",
-        "size_bytes": 2537283,
-        "sha256": "7c5e2f0147813cd7d99250449fac4a5ab0308a10ea56ca2e6d33690b39acb163",
+        "filename": "ru-fullcards-v4.4-20261224-7f6dca6b4104.sqlite.gz",
+        "size_bytes": 2538251,
+        "sha256": "2f2aece2af51b168857e3f31e30c8da0d457ea17be546149f3e2566b26664f45",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -47,7 +47,7 @@
         "cyrillic_script_only_works": 0,
         "total": 3184
       },
-      "note": "Full-cards candidate pack ru-fullcards-v4.3-20261224 (3184 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Published 2026-12-24 with Andrey's approval; supersedes v4.1 (Broken Empire trilogy added in v4.2; 12 cards for the BR30-59-D series bindings built from the working master after proven corrections; new cards carry the honest description stub and local cover placeholders, RU editions unverified per BR30-60-D)."
+      "note": "Full-cards candidate pack ru-fullcards-v4.4-20261224 (3184 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). v4.4 = v4.3 + verified series totals (series.total_known/completeness) for series whose proven composition the pack fully contains (incl. The Broken Empire 3/3, BR30-52-D). LOCAL BUILD ONLY, not published; publication requires Andrey's approval."
     }
   ]
 }
