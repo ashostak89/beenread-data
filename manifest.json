@@ -3,32 +3,32 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "ru-fullcards-v4.1-20261223-534ac819c55f",
+      "data_version": "ru-fullcards-v4.3-20261224-e7de40fb9124",
       "language": "ru",
       "languages": [
         "ru"
       ],
       "counts": {
-        "works": 3169,
-        "titles": 5966,
-        "authors": 1322,
-        "author_names": 2271,
-        "work_authors": 3561,
-        "editions": 3169,
-        "edition_languages": 3051,
-        "edition_isbns": 2833,
-        "external_refs": 3169,
-        "series": 307,
-        "series_titles": 307,
-        "series_members": 1079,
-        "work_descriptions": 3169
+        "works": 3184,
+        "titles": 5991,
+        "authors": 1324,
+        "author_names": 2275,
+        "work_authors": 3580,
+        "editions": 3184,
+        "edition_languages": 3066,
+        "edition_isbns": 2848,
+        "external_refs": 3184,
+        "series": 308,
+        "series_titles": 308,
+        "series_members": 1094,
+        "work_descriptions": 3184
       },
-      "size_bytes": 7409664,
-      "sha256": "534ac819c55f3ea52c83ab5702fc39ca208f11c4a9d43dc610c807560a75381f",
+      "size_bytes": 7438336,
+      "sha256": "e7de40fb9124b353284b8cf55842893b62616f04d821bfc5773d0f73e30da94b",
       "compressed": {
-        "filename": "ru-fullcards-v4.1-20261223-534ac819c55f.sqlite.gz",
-        "size_bytes": 2526491,
-        "sha256": "e8adbbbb08022e2cca9bee60d49f770f143019a7070e1352b2ca31a4cf1842e0",
+        "filename": "ru-fullcards-v4.3-20261224-e7de40fb9124.sqlite.gz",
+        "size_bytes": 2537283,
+        "sha256": "7c5e2f0147813cd7d99250449fac4a5ab0308a10ea56ca2e6d33690b39acb163",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -36,18 +36,18 @@
         "trigram"
       ],
       "min_app_version": "1.1.0",
-      "created_at": "2026-12-23",
+      "created_at": "2026-12-24",
       "experimental": true,
-      "work_ids_sha256": "b8103312f40a45acf007a2e3b1c45e047e1681792dac55ce2484473b95774a24",
+      "work_ids_sha256": "fcd9a1cbe266e6a74b22ae5c73e209c4d1ba155eaad27c23f48c68423d1c2f45",
       "evidence": {
-        "edition_language_works": 1966,
-        "explicit_title_language_works": 3169,
-        "both": 1966,
-        "language_evidenced_works": 3169,
+        "edition_language_works": 1968,
+        "explicit_title_language_works": 3184,
+        "both": 1968,
+        "language_evidenced_works": 3184,
         "cyrillic_script_only_works": 0,
-        "total": 3169
+        "total": 3184
       },
-      "note": "Full-cards candidate pack ru-fullcards-v4.1-20261223 (3169 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Published 2026-12-23 with Andrey's approval; supersedes v3 (series merges, numbering_continuous flags, Nemo position corrections)."
+      "note": "Full-cards candidate pack ru-fullcards-v4.3-20261224 (3184 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). Published 2026-12-24 with Andrey's approval; supersedes v4.1 (Broken Empire trilogy added in v4.2; 12 cards for the BR30-59-D series bindings built from the working master after proven corrections; new cards carry the honest description stub and local cover placeholders, RU editions unverified per BR30-60-D)."
     }
   ]
 }
