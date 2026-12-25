@@ -3,32 +3,32 @@
     {
       "format": "beenread_catalog_sqlite",
       "schema_version": 2,
-      "data_version": "ru-fullcards-v4.6-20261225-c725fb007501",
+      "data_version": "ru-fullcards-v4.7-20261225-b46d25291f0f",
       "language": "ru",
       "languages": [
         "ru"
       ],
       "counts": {
         "works": 3336,
-        "titles": 6239,
-        "authors": 1374,
-        "author_names": 2326,
+        "titles": 6248,
+        "authors": 1368,
+        "author_names": 2320,
         "work_authors": 3751,
         "editions": 3336,
-        "edition_languages": 3231,
-        "edition_isbns": 3054,
+        "edition_languages": 3244,
+        "edition_isbns": 3088,
         "external_refs": 3336,
         "series": 358,
         "series_titles": 358,
         "series_members": 1254,
         "work_descriptions": 3336
       },
-      "size_bytes": 7401472,
-      "sha256": "c725fb007501b67280d91a883d24661e2e0f741d3acf95e391f1bf05d3254795",
+      "size_bytes": 7393280,
+      "sha256": "b46d25291f0ffdbb4ebafd93d2df19e10bb2198a14378b0c7b1967b8bff6d768",
       "compressed": {
-        "filename": "ru-fullcards-v4.6-20261225-c725fb007501.sqlite.gz",
-        "size_bytes": 2499779,
-        "sha256": "1501320242aaacf297b49c6e2b2c9bb4476b20fbc2211f05b7d543d4e43f1d0d",
+        "filename": "ru-fullcards-v4.7-20261225-b46d25291f0f.sqlite.gz",
+        "size_bytes": 2498422,
+        "sha256": "10af88e2b9fe2a1b0faeb5b86577b01db4ded991d43835f28abcccfb6a58ba75",
         "encoding": "gzip"
       },
       "tokenizers": [
@@ -38,7 +38,7 @@
       "min_app_version": "1.1.0",
       "created_at": "2026-12-25",
       "experimental": true,
-      "work_ids_sha256": "0cc5d420237d9e9f9c179d26904c9ec40703cc23d6ac4c993fc869aa9b38fb3e",
+      "work_ids_sha256": "5d9da243125de126f26b8bbe6b855704edb61d550dc011115be0edfd8b52df17",
       "evidence": {
         "edition_language_works": 3336,
         "explicit_title_language_works": 3336,
@@ -47,7 +47,7 @@
         "cyrillic_script_only_works": 0,
         "total": 3336
       },
-      "note": "Full-cards candidate pack ru-fullcards-v4.6-20261225 (3336 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). v4.6 = v4.5 with BR30-143-D applied: 137 team annotations (BR30-137-D) replace all placeholders, 55 own duplicates swapped 1:1 for master works with field/series transfers (BR30-142-D maps), Herzen composite volume ol:OL31640707W as a separate card with an honest placeholder, series markers 128 complete / 230 NULL (BR30-143-D). LOCAL BUILD ONLY, not published; publication requires Andrey's approval."
+      "note": "Full-cards candidate pack ru-fullcards-v4.7-20261225 (3336 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). v4.7 = v4.6 with BR30-148-D applied: 31 wave-2 master cards atomically replace 31 own duplicates 1:1 (fields/series slots from post-BR147 master a8aac6fe; conflicting years held, not overwritten; review-only author links not promoted), plus rebuild r2: 3 ready Witcher replacements at slots 1/2/6 whose BR30-147-D master edges stand at the exact pack slots (own annotation/title_ru carried over, master cover/year), own 236->202, mixed series 102->89 (Witcher stays mixed: slots 5/7/8 remain own), series markers 128 complete / 230 NULL preserved. LOCAL BUILD ONLY, not published; publication requires Andrey's approval."
     }
   ]
 }
