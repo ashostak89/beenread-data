@@ -1,53 +1,53 @@
 {
   "packages": [
     {
+      "composition_projection": {
+        "base_sha256": "e5aa601e6422254ad32ec8b68eb21e97c60a18d4619b3f2c227ba687da2e9896",
+        "master_sha256": "7a65371eec4cd10284a2c29ea162fff39a1c7fa7870321a481a622795d4f397e",
+        "version": 1
+      },
+      "compressed": {
+        "encoding": "gzip",
+        "filename": "ru-fullcards-v4.12-20261225-88eb284a732d.sqlite.gz",
+        "sha256": "d5abe335ad6f8958664a1d99681d5c491f2af5a2ed5c1a1a7c6d62a906f5098e",
+        "size_bytes": 2540970
+      },
+      "counts": {
+        "author_names": 2317,
+        "authors": 1365,
+        "composition_item": 37,
+        "composition_scope": 11,
+        "composition_work_anchor": 45,
+        "edition_isbns": 3123,
+        "edition_languages": 3274,
+        "editions": 3350,
+        "external_refs": 3350,
+        "series": 358,
+        "series_members": 1253,
+        "series_titles": 358,
+        "titles": 6295,
+        "work_authors": 3765,
+        "work_descriptions": 3350,
+        "works": 3350
+      },
+      "created_at": "2026-12-25",
+      "data_version": "ru-fullcards-v4.12-20261225-88eb284a732d",
+      "experimental": true,
       "format": "beenread_catalog_sqlite",
-      "schema_version": 2,
-      "data_version": "ru-fullcards-v4.8-20261225-ca36641ae488",
       "language": "ru",
       "languages": [
         "ru"
       ],
-      "counts": {
-        "works": 3336,
-        "titles": 6266,
-        "authors": 1365,
-        "author_names": 2316,
-        "work_authors": 3751,
-        "editions": 3336,
-        "edition_languages": 3260,
-        "edition_isbns": 3107,
-        "external_refs": 3336,
-        "series": 358,
-        "series_titles": 358,
-        "series_members": 1253,
-        "work_descriptions": 3336
-      },
-      "size_bytes": 7401472,
-      "sha256": "ca36641ae488b7de0cb4c898e4ff04ce021a31b4e07d8f3a11799ba4063be474",
-      "compressed": {
-        "filename": "ru-fullcards-v4.8-20261225-ca36641ae488.sqlite.gz",
-        "size_bytes": 2499421,
-        "sha256": "9ae9ff9c1dd97af59856d094ec6488c3d54e811b4ffd9e3d6ac3a3b9f6cd0b39",
-        "encoding": "gzip"
-      },
+      "min_app_version": "1.1.0",
+      "note": "PRIVATE TEST CANDIDATE ONLY; no publication target or URL. BR30-175-D.",
+      "schema_version": 2,
+      "sha256": "88eb284a732d04bcb1e227a9a63e72d6ef24f14c6735d3168a5bf901c66b9528",
+      "size_bytes": 7639040,
       "tokenizers": [
         "unicode61",
         "trigram"
       ],
-      "min_app_version": "1.1.0",
-      "created_at": "2026-12-25",
-      "experimental": true,
-      "work_ids_sha256": "cb6715e6c97dc6f5920650e4b2a5a058e9f5fbd8092ed281cbf7c000d40a1e39",
-      "evidence": {
-        "edition_language_works": 3336,
-        "explicit_title_language_works": 3336,
-        "both": 3336,
-        "language_evidenced_works": 3336,
-        "cyrillic_script_only_works": 0,
-        "total": 3336
-      },
-      "note": "Full-cards candidate pack ru-fullcards-v4.8-20261225 (3336 cards): CC0 metadata (Open Library/Wikidata) + original BeenRead team annotations (work_descriptions). v4.8 = v4.7 with BR30-151-D part B applied (verified package, post-part-A master bbe37970): 19 atomic 1:1 replacements own->master (13 ADD_IF_EXACT + 5 RECHECK_ONLY + Witcher #7 ADD_ONLY_POST_PROOF); Witcher #5 stays own (atomic-alias gate closed) and 7 structural HOLDs excluded; editorial fields: 5 year conflicts resolved to master first-publication years (conflicts logged, verified package documents no master-year error), 'The Subtle Knife' title_ru = attested 'Чудесный нож' (polluted master title_ru not carried); 'Season of Storms' card preserved without a numbered edge in the main saga (links 1254->1253, Witcher numbering_continuous 1->0); own 202->183, mixed series 89->82, redirects 90->109, series markers 128 complete / 230 NULL preserved. LOCAL BUILD ONLY, not published; publication requires Andrey's approval."
+      "work_ids_sha256": "3f78da433e376b1e5518f13d55a1e40237d538c0bedda5ed334c178909af6473"
     }
   ]
 }
