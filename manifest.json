@@ -8,30 +8,30 @@
       },
       "compressed": {
         "encoding": "gzip",
-        "filename": "ru-fullcards-v4.14-20261226-9d31a3e9.sqlite.gz",
-        "sha256": "701f463293f45884e0f3767ff2fb480b8247e025e004a2914a0f97ba567addb3",
-        "size_bytes": 2700855
+        "filename": "ru-fullcards-v4.15-20261226-2a2bbd50.sqlite.gz",
+        "sha256": "e22f313a2973f176ff8c6eea54033e00688b26c228973c6e6047b7c42d272768",
+        "size_bytes": 2807825
       },
       "counts": {
-        "author_names": 2414,
-        "authors": 1420,
+        "author_names": 2482,
+        "authors": 1456,
         "composition_item": 37,
         "composition_scope": 11,
         "composition_work_anchor": 45,
-        "edition_isbns": 3125,
-        "edition_languages": 3276,
-        "editions": 3549,
-        "external_refs": 3549,
-        "series": 418,
-        "series_members": 1452,
-        "series_titles": 418,
-        "titles": 6568,
-        "work_authors": 3965,
-        "work_descriptions": 3549,
-        "works": 3549
+        "edition_isbns": 3126,
+        "edition_languages": 3277,
+        "editions": 3709,
+        "external_refs": 3709,
+        "series": 454,
+        "series_members": 1612,
+        "series_titles": 454,
+        "titles": 6797,
+        "work_authors": 4136,
+        "work_descriptions": 3709,
+        "works": 3709
       },
       "created_at": "2026-12-26",
-      "data_version": "ru-fullcards-v4.14-20261226-9d31a3e9",
+      "data_version": "ru-fullcards-v4.15-20261226-2a2bbd50",
       "experimental": true,
       "format": "beenread_catalog_sqlite",
       "language": "ru",
@@ -39,15 +39,15 @@
         "ru"
       ],
       "min_app_version": "1.1.0",
-      "note": "BR30-185-D local-only, no release destination; EN sidecar is draft and not consumed by current clients.",
+      "note": "Private QA candidate BR30-187-D; publication outside this build.",
       "schema_version": 2,
-      "sha256": "9d31a3e948775ee776e23482d43bf33aff4adcf9749f46c3eba5100fa4f6d364",
-      "size_bytes": 8126464,
+      "sha256": "2a2bbd50d1072afbaa51c88d56f5060e2d1208c486d0436ada99d6a24e76ad72",
+      "size_bytes": 8409088,
       "tokenizers": [
         "unicode61",
         "trigram"
       ],
-      "work_ids_sha256": "236b952850b341a7c960cc106e657587922eecc63d2062567f9417ba75b5d751"
+      "work_ids_sha256": "e22ece3493b825da113a65628f4680dc601f8fc1eef2336a9944220e51310060"
     }
   ]
 }
